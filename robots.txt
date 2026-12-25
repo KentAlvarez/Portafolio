@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kentalvarez.github.io/Portafolio/sitemap-index.xml
