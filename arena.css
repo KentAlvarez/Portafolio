@@ -37,9 +37,9 @@ label+label meter::-webkit-meter-optimum-value{background:#ff8060}
 .flow span{background:#132940;padding:6px;border:1px solid #416284;border-radius:5px;font-size:13px}
 .features{display:grid;grid-template-columns:1fr 1fr}
 .features a{display:flex;flex-direction:column;justify-content:center;padding:4vw;min-height:clamp(225px,21vw,370px);position:relative;isolation:isolate;background:#0d192a;overflow:hidden}
-.features a:before,.features a:after{content:'';position:absolute;inset:0;z-index:-1;background:var(--art) center 43%/cover}
+.features a:before,.features a:after{content:'';position:absolute;inset:0;z-index:-1;background:url('./images/mysims-kingdom.webp') center 43%/cover}
 .features a:after{background:linear-gradient(90deg,#06101bf5,#071428b5 45%,#06101b11)}
-.features a+a:before{background-size:auto 116%;background-position:right 35%;background-repeat:no-repeat;mask-image:linear-gradient(90deg,transparent 53%,black 85%)}
+.features a+a:before{background-image:url('./images/kent-alvarez.webp');background-size:auto 116%;background-position:right 35%;background-repeat:no-repeat;mask-image:linear-gradient(90deg,transparent 53%,black 85%)}
 .features strong{font-size:clamp(31px,3vw,56px);line-height:1;letter-spacing:-.05em;max-width:13ch}
 .features strong:after{content:'';display:block;background:#22d3ee;width:46px;height:3px;margin:20px 0}
 .features span{font-size:clamp(14px,1.22vw,21px);max-width:65%}
